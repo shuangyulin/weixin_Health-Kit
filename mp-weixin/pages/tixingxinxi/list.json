@@ -1,0 +1,8 @@
+{
+  "navigationBarBackgroundColor": "#D6B8FF",
+  "navigationBarTextStyle": "white",
+  "usingComponents": {
+    "mescroll-uni": "/components/mescroll-uni/mescroll-uni",
+    "w-picker": "/components/w-picker/w-picker"
+  }
+}
